@@ -1,0 +1,150 @@
+<!--
+Single-file website for Nazaret.com
+Instructions:
+1) Replace placeholder text, logo, and images (in the <img> tags or background-image URLs).
+2) To enable the contact form, sign up at Formspree (https://formspree.io) and replace the form 'action' attribute with your form endpoint.
+3) To deploy: upload this file to a static host (Netlify, Vercel, GitHub Pages) and point nazaret.com DNS to that host.
+--><!doctype html>
+
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Nazaret — Welcome</title>
+  <meta name="description" content="Nazaret — your place for creative services and projects.">
+  <!-- Open Graph -->
+  <meta property="og:title" content="Nazaret" />
+  <meta property="og:description" content="Creative services and projects by Nazaret." />
+  <meta property="og:image" content="/og-image.png" />
+  <meta property="og:type" content="website" />  <!-- Favicon placeholder -->  <link rel="icon" href="/favicon.ico">  <!-- Tailwind CDN for quick styling (suitable for prototypes). For production, build with Tailwind. -->  <script src="https://cdn.tailwindcss.com"></script>  <style>
+    /* small custom styles */
+    .gradient-hero { background: linear-gradient(120deg, #4f46e5 0%, #06b6d4 100%); }
+    .glass { background: rgba(255,255,255,0.06); backdrop-filter: blur(6px); }
+  </style></head>
+<body class="antialiased text-slate-100 bg-slate-900">
+  <!-- Header -->
+  <header class="fixed w-full z-30">
+    <div class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
+      <a href="#" class="flex items-center gap-3">
+        <div class="w-10 h-10 rounded-lg bg-white/10 flex items-center justify-center font-bold">N</div>
+        <span class="text-lg font-semibold">Nazaret</span>
+      </a>
+      <nav class="hidden md:flex gap-6 items-center text-sm">
+        <a href="#about" class="hover:underline">About</a>
+        <a href="#services" class="hover:underline">Services</a>
+        <a href="#projects" class="hover:underline">Projects</a>
+        <a href="#contact" class="hover:underline">Contact</a>
+      </nav>
+      <button id="mobile-toggle" class="md:hidden p-2 bg-white/6 rounded-lg">☰</button>
+    </div>
+  </header>  <!-- Mobile nav -->  <div id="mobile-nav" class="md:hidden fixed inset-x-4 top-20 glass rounded-lg p-4 hidden">
+    <a href="#about" class="block py-2">About</a>
+    <a href="#services" class="block py-2">Services</a>
+    <a href="#projects" class="block py-2">Projects</a>
+    <a href="#contact" class="block py-2">Contact</a>
+  </div>  <!-- Hero -->  <main class="pt-28">
+    <section class="gradient-hero py-20">
+      <div class="max-w-6xl mx-auto px-6 grid grid-cols-1 md:grid-cols-2 gap-10 items-center">
+        <div>
+          <h1 class="text-4xl md:text-5xl font-extrabold leading-tight">Nazaret — Creative work that moves people</h1>
+          <p class="mt-4 text-slate-100/90 max-w-xl">We build brands, products and experiences. Design, development, and strategy — handcrafted for ambitious projects.</p>
+          <div class="mt-6 flex gap-4">
+            <a href="#contact" class="px-5 py-3 bg-white text-slate-900 rounded-lg font-semibold">Get in touch</a>
+            <a href="#projects" class="px-5 py-3 border border-white/20 rounded-lg">See projects</a>
+          </div>
+        </div>
+        <div class="flex justify-center md:justify-end">
+          <!-- Replace with an actual screenshot or illustration -->
+          <div class="w-full max-w-md h-64 rounded-xl bg-white/6"></div>
+        </div>
+      </div>
+    </section><!-- About -->
+<section id="about" class="py-16">
+  <div class="max-w-5xl mx-auto px-6 text-center">
+    <h2 class="text-3xl font-bold">About Nazaret</h2>
+    <p class="mt-4 text-slate-300 max-w-3xl mx-auto">Nazaret is a creative studio focused on building digital products and brands with clarity and craft. We combine strategy, design and engineering to ship polished results.</p>
+  </div>
+</section>
+
+<!-- Services -->
+<section id="services" class="py-16 bg-slate-800/40">
+  <div class="max-w-6xl mx-auto px-6">
+    <h3 class="text-2xl font-bold text-center">Services</h3>
+    <div class="mt-8 grid grid-cols-1 md:grid-cols-3 gap-6">
+      <div class="p-6 bg-white/5 rounded-lg">
+        <h4 class="font-semibold">Brand & Identity</h4>
+        <p class="mt-2 text-sm text-slate-300">Logo, messaging, and visual systems to make your brand memorable.</p>
+      </div>
+      <div class="p-6 bg-white/5 rounded-lg">
+        <h4 class="font-semibold">Product Design</h4>
+        <p class="mt-2 text-sm text-slate-300">UX/UI, prototyping, and user research to build delightful products.</p>
+      </div>
+      <div class="p-6 bg-white/5 rounded-lg">
+        <h4 class="font-semibold">Web Development</h4>
+        <p class="mt-2 text-sm text-slate-300">Fast, accessible websites and apps using modern tooling.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Projects -->
+<section id="projects" class="py-16">
+  <div class="max-w-6xl mx-auto px-6">
+    <h3 class="text-2xl font-bold">Selected Projects</h3>
+    <div class="mt-6 grid grid-cols-1 md:grid-cols-3 gap-6">
+      <div class="rounded-lg overflow-hidden bg-white/5 p-4">
+        <div class="h-40 bg-white/3 rounded-md"></div>
+        <h4 class="mt-4 font-semibold">Project One</h4>
+        <p class="text-sm text-slate-300">Short description of the project and results.</p>
+      </div>
+      <div class="rounded-lg overflow-hidden bg-white/5 p-4">
+        <div class="h-40 bg-white/3 rounded-md"></div>
+        <h4 class="mt-4 font-semibold">Project Two</h4>
+        <p class="text-sm text-slate-300">Short description of the project and results.</p>
+      </div>
+      <div class="rounded-lg overflow-hidden bg-white/5 p-4">
+        <div class="h-40 bg-white/3 rounded-md"></div>
+        <h4 class="mt-4 font-semibold">Project Three</h4>
+        <p class="text-sm text-slate-300">Short description of the project and results.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Contact -->
+<section id="contact" class="py-16 bg-slate-900/40">
+  <div class="max-w-4xl mx-auto px-6">
+    <h3 class="text-2xl font-bold text-center">Let's talk</h3>
+    <p class="text-center mt-2 text-slate-300">Tell us about your project — we'll reply within 2 business days.</p>
+
+    <form class="mt-8 grid grid-cols-1 md:grid-cols-2 gap-4" action="https://formspree.io/f/your-form-id" method="POST">
+      <input name="name" required placeholder="Your name" class="p-3 rounded bg-white/5" />
+      <input name="email" type="email" required placeholder="Email" class="p-3 rounded bg-white/5" />
+      <input name="company" placeholder="Company (optional)" class="p-3 rounded bg-white/5 md:col-span-2" />
+      <textarea name="message" placeholder="Tell us about the project" rows="6" class="p-3 rounded bg-white/5 md:col-span-2"></textarea>
+      <button type="submit" class="md:col-span-2 px-5 py-3 bg-indigo-600 rounded font-semibold">Send message</button>
+    </form>
+
+    <div class="mt-6 text-center text-slate-400 text-sm">
+      Or email us at <a href="mailto:hello@nazaret.com" class="underline">hello@nazaret.com</a>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="py-8 text-center text-slate-400">
+  <div class="max-w-6xl mx-auto px-6">© <span id="year"></span> Nazaret. All rights reserved.</div>
+</footer>
+
+  </main>  <script>
+    // mobile nav toggle
+    const mobileToggle = document.getElementById('mobile-toggle');
+    const mobileNav = document.getElementById('mobile-nav');
+    mobileToggle?.addEventListener('click', () => {
+      mobileNav.classList.toggle('hidden');
+    });
+
+    // auto year
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script></body>
+</html>
